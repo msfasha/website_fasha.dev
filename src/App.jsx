@@ -106,6 +106,7 @@ function App() {
               </div>
             </div>
             <div className="hero-socials">
+              <a href="/Mohammad-Fasha-CV.pdf" target="_blank" rel="noopener noreferrer" className="social-btn">CV</a>
               <a href="https://www.linkedin.com/in/fasha" target="_blank" rel="noopener noreferrer" className="social-btn">LinkedIn</a>
               <a href="https://github.com/msfasha" target="_blank" rel="noopener noreferrer" className="social-btn">GitHub</a>
               <a href="https://x.com/MohammadFasha" target="_blank" rel="noopener noreferrer" className="social-btn">X</a>
