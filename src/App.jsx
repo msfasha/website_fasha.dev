@@ -24,7 +24,7 @@ const experiences = [
     period: '2008 – 2015',
     role: 'ICT Expert & Projects Manager',
     org: "Jordan's Command and Control Center (JC3)",
-    desc: "Led a multi-phase initiative renovating the Command-and-Control framework for Jordan's Public Security Directorate, Civil Defense, and Gendarmerie Forces.",
+    desc: "Member of the Program Management Office (PMO) for a multi-phase initiative renovating the Command-and-Control framework for Jordan's Public Security Directorate, Civil Defense, and Gendarmerie Forces.",
   },
   {
     period: '1996 – 2008',
