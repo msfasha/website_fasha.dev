@@ -18,7 +18,7 @@ const experiences = [
     period: '2015 – 2020',
     role: 'IT Director & Projects Manager',
     org: "Anti-Money Laundering Unit (AMLU) — Jordan's Financial Intelligence Unit",
-    desc: "Established the IT Directorate, built a Tier-3 Data Center, modernized the AML/CTF framework in coordination with UNODC. Certified Anti-Money Laundering Specialist (CAMS).",
+    desc: "Established the IT Directorate, built a Tier-3 Data Center, modernized the AML/CTF framework in Jordan in coordination with UNODC. Certified Anti-Money Laundering Specialist (CAMS).",
   },
   {
     period: '2008 – 2015',
