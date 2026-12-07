@@ -95,7 +95,7 @@ function App() {
             <p className="hero-bio">
               A seasoned ICT practitioner and university professor with 28 years of experience
               in Telecommunications and Information Technology. Passionate about AI, NLP, big data,
-              and the rewarding experience of university teaching. CTO at Raseen Labs.
+              and the rewarding experience of university teaching. Co-founder and CTO of Raseen Labs.
             </p>
             <div className="hero-contact">
               <span className="contact-item">Amman, Jordan</span>
